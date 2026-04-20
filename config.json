@@ -1,0 +1,58 @@
+{
+    "capture_sample_rate": 48000,
+    "processing_sample_rate": 16000,
+    "sample_rate": 16000,
+    "frame_duration_ms": 30,
+    "device_index": 54,
+    
+    "asr_model": "large-v3",
+    "asr_device": "cuda",
+    "asr_compute_type": "float16",
+    "beam_size": 3,
+    "best_of": 3,
+    "temperature": [0.0, 0.2],
+    "vad_min_speech_ms": 120,
+    
+    "no_speech_threshold": 0.85,
+    "compression_ratio_threshold": 2.6,
+    "logprob_threshold": -0.5,
+    "initial_prompt": "Gaming voice chat with callouts like push, rotate, nice, good job, toxic, noob.",
+    
+    "classifier_model_path": "models/toxicbert-ft-v11-balanced-80percent",
+    "classifier_device": "cuda",
+    "classifier_max_length": 64,
+    
+    "ema_alpha": 0.3,
+    "hysteresis_up": 0.35,
+    "hysteresis_down": 0.15,
+    "smoothing_window_s": 1.2,
+    
+    "vad_aggressiveness": 2,
+    
+    "dynamic_chunk_min_seconds": 1.2,
+    "dynamic_chunk_max_seconds": 6.0,
+    "dynamic_chunk_extension_seconds": 1.0,
+    "dynamic_chunk_silence_threshold_seconds": 1.0,
+    "dynamic_chunk_speech_energy_threshold": 0.005,
+    
+    "show_hud": true,
+    "enable_sound_cues": true,
+    "log_transcripts": true,
+    
+    "redact_names": true,
+    "local_only": true,
+    
+    "plink_enabled": true,
+    "plink_port": "COM7",
+    "plink_file": "/ext/subghz/C2.sub",
+    "plink_count": 1,
+    "plink_device": 0,
+    "plink_path": "C:\\Program Files\\PuTTY\\plink.exe",
+    
+    "confidence_threshold_positive": 0.8,
+    "confidence_threshold_negative": 0.9,
+    
+    "preprocessing_gain": 2.5,
+    "enable_noise_reduction": true,
+    "enable_audio_preprocessing": false
+  }
